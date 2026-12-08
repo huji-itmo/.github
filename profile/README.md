@@ -88,27 +88,7 @@ Coursework and projects from ITMO University’s Computer Science and Engineerin
     - [modeling-lab2](https://github.com/huji-itmo/modeling-lab2)
     - [modeling-lab3](https://github.com/huji-itmo/modeling-lab3)
 
-## More coursework by subject
-
-### Information Security
-
-- [infosec-lab1](https://github.com/huji-itmo/infosec-lab1) — Secure Spring Boot REST API with static analysis and dependency scanning in CI.
-- [infosec-lab2](https://github.com/huji-itmo/infosec-lab2) — Information Security Lab 2 theory notes on software vulnerabilities, patching, and regression testing.
-- [infosec-lab3](https://github.com/huji-itmo/infosec-lab3) — Information Security Lab 3 theory notes on web application auditing and STRIDE threat modeling.
-- [infosec-lab4](https://github.com/huji-itmo/infosec-lab4) — Information Security Lab 4 theory notes on OWASP ZAP and web application security testing.
-- [infosec-lab5](https://github.com/huji-itmo/infosec-lab5) — Information Security Lab 5 theory notes on password managers, password reuse, and two-factor authentication.
-- [infosec-lab6](https://github.com/huji-itmo/infosec-lab6) — Information Security Lab 6 theory notes on symmetric and public-key cryptography.
-- [infosec-lab7](https://github.com/huji-itmo/infosec-lab7) — Information Security Lab 7 theory notes on browser privacy, cookies, and HTTPS.
-- [infosec-lab8](https://github.com/huji-itmo/infosec-lab8) — Information Security Lab 8 theory notes on data breaches and digital hygiene.
-
-### Virtualization Technologies
-
-- [virtualization-technologies-lab1](https://github.com/huji-itmo/virtualization-technologies-lab1) — VirtualBox lab comparing networking modes between Windows and Ubuntu guests.
-- [virtualization-technologies-lab2](https://github.com/huji-itmo/virtualization-technologies-lab2) — Nested KVM virtualization with an Ubuntu host VM and a Fedora guest.
-
-### Database and Application Refactoring
-
-- [db-and-app-refactoring](https://github.com/huji-itmo/db-and-app-refactoring) — Java and PostgreSQL bookstore labs for the Database and Application Refactoring course.
+## Semester 6
 
 ### Distributed Databases
 
@@ -148,3 +128,49 @@ Coursework and projects from ITMO University’s Computer Science and Engineerin
 - [blps-rubka](https://github.com/huji-itmo/blps-rubka) — Study notes and practice problems for the Business Logic of Software Systems assessment.
 - [yasheri_vault](https://github.com/huji-itmo/yasheri_vault) — Study notes and coursework materials for ITMO computer science classes.
 - [romboooo-computational-mathematics](https://github.com/huji-itmo/romboooo-computational-mathematics) — Fork of computational mathematics labs - numerical methods and algorithms.
+
+## Semester 7
+
+### Information Security
+
+- [infosec-lab1](https://github.com/huji-itmo/infosec-lab1) — Secure Spring Boot REST API with static analysis and dependency scanning in CI.
+- [infosec-lab2](https://github.com/huji-itmo/infosec-lab2) — Information Security Lab 2 theory notes on software vulnerabilities, patching, and regression testing.
+- [infosec-lab3](https://github.com/huji-itmo/infosec-lab3) — Information Security Lab 3 theory notes on web application auditing and STRIDE threat modeling.
+- [infosec-lab4](https://github.com/huji-itmo/infosec-lab4) — Information Security Lab 4 theory notes on OWASP ZAP and web application security testing.
+- [infosec-lab5](https://github.com/huji-itmo/infosec-lab5) — Information Security Lab 5 theory notes on password managers, password reuse, and two-factor authentication.
+- [infosec-lab6](https://github.com/huji-itmo/infosec-lab6) — Information Security Lab 6 theory notes on symmetric and public-key cryptography.
+- [infosec-lab7](https://github.com/huji-itmo/infosec-lab7) — Information Security Lab 7 theory notes on browser privacy, cookies, and HTTPS.
+- [infosec-lab8](https://github.com/huji-itmo/infosec-lab8) — Information Security Lab 8 theory notes on data breaches and digital hygiene.
+
+### Virtualization Technologies
+
+- [virtualization-technologies-lab1](https://github.com/huji-itmo/virtualization-technologies-lab1) — VirtualBox lab comparing networking modes between Windows and Ubuntu guests.
+- [virtualization-technologies-lab2](https://github.com/huji-itmo/virtualization-technologies-lab2) — Nested KVM virtualization with an Ubuntu host VM and a Fedora guest.
+
+### Database and Application Refactoring
+
+- [db-and-app-refactoring](https://github.com/huji-itmo/db-and-app-refactoring) — Java and PostgreSQL bookstore labs for the Database and Application Refactoring course.
+
+### Computer Systems Design
+
+- [STM32 labs](https://github.com/paryashie-yasheri/stm32valeronNhui)
+
+### VR Application Development
+
+- [Unity VR project](https://github.com/paryashie-yasheri/rpvr)
+
+### Service-Oriented Architecture
+
+- [Service-oriented architecture labs](https://github.com/paryashie-yasheri/soa)
+
+### Software Engineering Economics
+
+- [Software engineering economics coursework](https://github.com/paryashie-yasheri/epi)
+
+### Distributed Computing
+
+- Labs 1–5 in C. The repository is private.
+
+### Software Quality
+
+- Coursework is completed during practice sessions. There is no course repository.
