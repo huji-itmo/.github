@@ -110,8 +110,8 @@ Coursework and projects from ITMO University’s Computer Science and Engineerin
 - [ai-systems-lab1](https://github.com/huji-itmo/ai-systems-lab1) - AI systems lab - introduction to artificial intelligence concepts and methods.
 - [ai-systems-lab2](https://github.com/huji-itmo/ai-systems-lab2) - Artificial Intelligence systems laboratory work focusing on Prolog-based knowledge representation and reasoning.
 - [ai-systems-lab3](https://github.com/huji-itmo/ai-systems-lab3) *(fork)* - AI systems lab - linear regression implementation from scratch using NumPy/Pandas only.
-- [ai-systems-lab4](https://github.com/huji-itmo/ai-systems-lab4) *(fork)* - AI systems lab - k-NN (k-Nearest Neighbors) algorithm implementation from scratch.
-- [ai-systems-lab5](https://github.com/huji-itmo/ai-systems-lab5) *(fork)* - AI systems lab - k-NN (k-Nearest Neighbors) algorithm implementation from scratch.
+- [ai-systems-lab4](https://github.com/huji-itmo/ai-systems-lab4) *(fork)* - Distance-weighted k-nearest neighbors classifier for diabetes outcomes.
+- [ai-systems-lab5](https://github.com/huji-itmo/ai-systems-lab5) *(fork)* - Interactive C4.5 decision tree for predicting student grades from course survey data.
 
 ### Information Systems
 
